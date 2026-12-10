@@ -1,0 +1,8 @@
+<form method="POST" action="{% url 'book_borrow' book.pk %}" style="display:inline">
+    {% csrf_token %}
+    <button class="btn btn-warning">Borrow</button>
+</form>
+<form method="POST" action="{% url 'book_return' book.pk %}" style="display:inline">
+    {% csrf_token %}
+    <button class="btn btn-success">Return</button>
+</form>

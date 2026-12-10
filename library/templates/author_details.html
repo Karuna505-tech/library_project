@@ -1,0 +1,8 @@
+<h1>{{author.name}}</h1>
+<h3>Book by this author:</h3>
+<ul>
+  {% for book in author.books.all %}
+    <li>{{ book.title }}</li>
+{% endfor %}
+</ul>
+
